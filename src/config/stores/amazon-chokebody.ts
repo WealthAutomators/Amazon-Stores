@@ -26,7 +26,7 @@ export const amazonChokebodyConfig: StoreConfig = {
   routes: { home: getAmazonSalesDashboardPath("amazon-chokebody") },
   dashboard: {
     asinTitle: "Deep dive into your sales",
-    asinComparisonLabel: "Compared to prior week (November 16 – November 22, 2026)",
+    asinComparisonLabel: "Compared to prior week (November 23 – November 29, 2026)",
     defaultAsinCategory: "increasing_sales",
     asinLayout: "carousel",
   },
