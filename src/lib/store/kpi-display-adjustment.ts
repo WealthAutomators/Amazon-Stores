@@ -2,11 +2,11 @@ import type { StoreId } from "@/config/stores/types";
 import type { CompareSalesAggregate, SalesTimeSeriesPoint } from "@/types/amazon";
 
 /** Default headline KPI uplift applied to snapshot cards and chart series. */
-export const STORE_KPI_DISPLAY_MULTIPLIER = 2.118738624;
+export const STORE_KPI_DISPLAY_MULTIPLIER = 2.11901406;
 
 /** Pin ordered product sales to an exact KPI total for a store. */
 const AMAZON_KPI_SALES_TARGETS: Partial<Record<StoreId, number>> = {
-  "amazon-chokebody": 4_072_041.79,
+  "amazon-chokebody": 4_100_953.29,
 };
 
 export function getAmazonKpiDisplayMultiplier(
